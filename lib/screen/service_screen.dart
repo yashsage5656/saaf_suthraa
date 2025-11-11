@@ -100,7 +100,7 @@ class ServicesScreen extends StatelessWidget {
                             shape: RoundedRectangleBorder(
                               borderRadius: BorderRadius.circular(10),
                             ),
-                          ),
+                            ),
                           child: const Text(
                             'Book Now',
                             style: TextStyle(color: Colors.white, fontSize: 16),
