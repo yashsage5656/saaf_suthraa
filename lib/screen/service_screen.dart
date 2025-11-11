@@ -102,7 +102,7 @@ class ServicesScreen extends StatelessWidget {
                             ),
                             ),
                           child: const Text(
-                            'Book Now',
+                            'Book Now ',
                             style: TextStyle(color: Colors.white, fontSize: 16),
                           ),
                         ),
